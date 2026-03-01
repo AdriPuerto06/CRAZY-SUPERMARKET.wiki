@@ -1,10 +1,9 @@
-# Yield to the Acorn Project 2: "Crazy Supermaket"
-![alt](url)
+# Yield to the Acorn -- Project 2
+![Logo](https://github.com/pauot16/my-photos/blob/main/YieldToTheAcorn.png)
 
-# Game Title
-![alt](url)
+# Crazy Supermaket
+![CrazySupermarket](https://github.com/pauot16/my-photos/blob/main/CARRITO_LOGO_ADRI.png)
 
-__"Crazy Supermaket" Logo__
 
 # Game Description
 
@@ -12,34 +11,25 @@ __"Crazy Supermaket" Logo__
 
 # Members
 
-_**Game & Lvl Designer - Sub Dev - QA - Technical artist - 2D Artist**:_ _Pau Gallego_ 
-* Github: [pau-gallego](http://github.com/pauot16)
-
 _**Main Developer - QA - Technical team leader**:_ _Erik Argemí_ 
 * Github: [erik-argemi](https://github.com/ErikArgemi)
 
 _**Game & Lvl Designer - Sub Dev - QA - 2D Artist**:_ _Biel Cadenas_ 
 * Github: [biel-cadenas](https://github.com/Cadebene)
 
-_**Main Developer - QA - Audio**:_ _Adri Puerto_ 
-* Github: [adria-puerto](https://github.com/AdriPuerto06)
-
-_**QA - Audio - Technical Documents writer - Sub Dev**:_ _Adam Molina_ 
-* Github: [adam-molina](https://github.com/Adomusss)
+_**Game & Lvl Designer - Sub Dev - QA - Technical artist - 2D Artist**:_ _Pau Gallego_ 
+* Github: [pau-gallego](http://github.com/pauot16)
 
 _**Main Developer - QA - Audio**:_ _David Garcia_ 
 * Github: [david-garcia](https://github.com/chamardo)
 
+_**QA - Audio - Technical Documents writer - Sub Dev**:_ _Adam Molina_ 
+* Github: [adam-molina](https://github.com/Adomusss)
+
+_**Main Developer - QA - Audio**:_ _Adri Puerto_ 
+* Github: [adria-puerto](https://github.com/AdriPuerto06)
 
 
 # Index
 
 * [General Analysis](https://github.com/Cadebene/Awelita-/wiki/General-Analysis)
-
-* [Design]()
-
-* [UI]()
-
-* [Audio]()
-
-* [Art]()
