@@ -11,6 +11,10 @@ Move Right → D
 
 Interact with NPCs → Left Click
 
+Load → F5
+
+Save → F6
+
 ## DEVs
 Close Game → Q + P
 
