@@ -15,6 +15,8 @@ Load → F5
 
 Save → F6
 
+Pause → Escape
+
 ## DEVs
 Close Game → Q + P
 
