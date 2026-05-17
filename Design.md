@@ -3,11 +3,13 @@
 ## Movement
 Move Left → A
 
-Move Up→ W
+Move Up → W
 
 Move Down→ S
 
 Move Right → D
+
+Open Inventory → I
 
 Interact with NPCs → Left Click
 
