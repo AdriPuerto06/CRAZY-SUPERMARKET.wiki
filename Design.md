@@ -19,6 +19,8 @@ Save → F6
 
 Pause → Escape
 
+Mute → M
+
 ## DEVs
 Close Game → Q + P
 
