@@ -26,6 +26,4 @@ Close Game → Q + P
 
 Skip Intro → Space
 
-Back on Menus → B
-
 God Mode → G
